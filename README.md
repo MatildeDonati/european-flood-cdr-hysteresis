@@ -7,12 +7,7 @@
 
 ## 1. Scientific Motivation & Physical Background
 
-Anthropogenic $\text{CO}_2$ emissions are the primary driver of global warming and hydrological cycle intensification. Under Paris Agreement overshoot pathways, large-scale **Carbon Dioxide Removal (CDR)** is evaluated as a primary strategy to return global temperatures below $1.5\text{–}2\,^\circ\text{C}$. However, the Earth system does not respond symmetrically to emissions and removal: deep ocean heat inertia, delayed Atlantic Meridional Overturning Circulation (AMOC) recovery, and land-surface storage lags cause climate variables to follow path-dependent **hysteresis** trajectories.
-
-In Europe, river floods are governed by the compound interaction of three primary physical mechanisms:
-1. **Antecedent Soil Moisture Excess:** Dominates flood generation across Western, Central, and Southeastern Europe.
-2. **Snowmelt:** Governs seasonal flood peaks across Northeastern Europe and Scandinavia.
-3. **Extreme Precipitation:** Acts as the primary standalone trigger mainly in steep, high-relief mountain belts (Alps, Carpathians, Pyrenees).
+Anthropogenic $\text{CO}_2$ emissions are the primary driver of global warming and hydrological cycle intensification. Under Paris Agreement overshoot pathways, large-scale **Carbon Dioxide Removal (CDR)** is evaluated as a primary strategy to return global temperatures below $1.5\text{–}2\,^\circ\text{C}$. However, the Earth system does not respond symmetrically to emissions and removal, causing climate variables to follow path-dependent **hysteresis** trajectories.
 
 By combining idealized CMIP6 overshoot simulations with extreme precipitation indices, quantitative hysteresis/reversibility diagnostics, historical impact records, and non-linear statistical emulation, this thesis evaluates both the **physical reversibility of European flood drivers** and the **socio-economic reversibility of flood damages**.
 
