@@ -1,0 +1,13 @@
+intake
+intake-esm
+zarr
+fsspec
+gcsfs
+cftime
+netCDF4
+dask
+xarray
+scipy
+numpy
+pandas
+matplotlib
